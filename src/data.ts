@@ -2,8 +2,7 @@ export const profile = {
   name: "Farhaan Qaisar Usmani",
   email: "usmafarh@sheridancollege.ca",
   linkedin: "https://www.linkedin.com/in/farhaan-qaisar-usmani",
-  // Drop your PDF at public/Farhaan-Usmani-Resume.pdf
-  resume: "/Farhaan-Usmani-Resume.pdf",
+  resume: "https://farhaan-qaisar-usmani.me/farhaanresume/resume.pdf",
 }
 
 export const navLinks = [
