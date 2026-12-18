@@ -1,8 +1,7 @@
 export const profile = {
   name: "Farhaan Qaisar Usmani",
   email: "usmafarh@sheridancollege.ca",
-  // Replace with your real profile URL
-  linkedin: "https://www.linkedin.com/",
+  linkedin: "https://www.linkedin.com/in/farhaan-qaisar-usmani",
   // Drop your PDF at public/Farhaan-Usmani-Resume.pdf
   resume: "/Farhaan-Usmani-Resume.pdf",
 }
