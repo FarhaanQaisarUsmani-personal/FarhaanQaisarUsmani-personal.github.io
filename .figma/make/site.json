@@ -1,0 +1,10 @@
+{
+  "description": "Showcases Farhaan Qaisar Usmani’s software projects, experience, skills, and résumé to help Toronto recruiters assess him for Summer 2027 internships.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
