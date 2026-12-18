@@ -48,7 +48,8 @@ export default function Nav() {
           })}
           <a
             href={profile.resume}
-            download
+            target="_blank"
+            rel="noopener noreferrer"
             className="ml-3 inline-flex h-9 items-center border border-line-strong px-3.5 font-mono text-[12px] font-medium uppercase tracking-[0.14em] text-ice transition-colors hover:border-electric hover:text-electric"
           >
             Résumé
@@ -84,10 +85,11 @@ export default function Nav() {
           ))}
           <a
             href={profile.resume}
-            download
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-4 flex h-12 items-center justify-center border border-line-strong font-mono text-[12px] uppercase tracking-[0.14em] text-ice hover:border-electric"
           >
-            Download Résumé
+            View Résumé
           </a>
         </nav>
       )}

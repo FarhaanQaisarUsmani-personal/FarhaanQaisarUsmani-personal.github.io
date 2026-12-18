@@ -1,5 +1,5 @@
 import { profile } from "../data"
-import { Download } from "./Icons"
+import { ArrowUpRight } from "./Icons"
 import NodeCloud, { graphStats } from "./NodeCloud"
 import { Button, Label } from "./ui"
 
@@ -42,8 +42,8 @@ export default function Hero() {
 
         <div className="mt-10 flex flex-col gap-3 sm:flex-row">
           <Button href="#work">View Projects</Button>
-          <Button href={profile.resume} variant="secondary" icon={<Download />} download>
-            Download Résumé
+          <Button href={profile.resume} variant="secondary" icon={<ArrowUpRight />} external>
+            View Résumé
           </Button>
         </div>
       </div>
